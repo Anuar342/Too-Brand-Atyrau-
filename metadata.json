@@ -1,0 +1,6 @@
+{
+  "name": "Renew Clinic — Центр неврологии на Ерниязова, 5",
+  "description": "Медицинский центр неврологии и нейрореабилитации Renew Clinic по адресу ул. Ерниязова, 5. Онлайн-запись к неврологам, нейродиагностика, каталог услуг и прайс.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
